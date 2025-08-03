@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подключение к серверу Rust</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            text-align: center;
+            max-width: 400px;
+        }
+        .connect-btn {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            margin: 20px 0;
+            display: inline-block;
+            text-decoration: none;
+        }
+        .connect-btn:hover {
+            transform: scale(1.05);
+        }
+        .server-info {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Подключение к серверу Rust</h1>
+        <div class="server-info">
+            <p><strong>IP:</strong> 46.174.55.129</p>
+            <p><strong>Порт:</strong> 28015</p>
+        </div>
+        <a href="steam://connect/46.174.55.129:28015" class="connect-btn">
+            🚀 Подключиться к серверу
+        </a>
+        <p style="color: #666; font-size: 14px;">
+            Нажмите кнопку выше, чтобы запустить Steam и подключиться к серверу
+        </p>
+    </div>
+
+    <script>
+        // Автоматическое перенаправление через 3 секунды
+        setTimeout(function() {
+            window.location.href = 'steam://connect/46.174.55.129:28015';
+        }, 3000);
+    </script>
+</body>
+</html> 
